@@ -1,0 +1,92 @@
+PODCAST 3 V6 FIXES Claude NOT APPROVED v5 blockers 1-7 (20 Dec 2026) NOT PUBLISHED, nothing uploaded
+Build: build_v6.py (copy of build_v5.py), script-v6.md, zh_sent_v6.py, make_endcard_v6.py. V5 files untouched.
+Timing method: pack sentence starts measured on the actual narration audio (ffmpeg silencedetect
+noise=-38dB:d=0.18 on audio_v5 Merged8_9/Scene21/Scene22/Scene23/Scene24), not guessed fractions.
+Chips, background changes, EN captions and ZH captions in those scenes all use those sentence starts.
+
+1 Chip typo FIXED: every percent chip now has a space ("70 percent off", "35 percent off",
+  "20 percent off", "40 percent off") in Merged/Scene21/Scene22/Scene23/Scene24.
+  Grep of build_v6.py: no digit+percent without space remains. Frames frame-merged-cossacks.jpg,
+  frame-scene23-eldorado.jpg, frame-scene24-chip.jpg show "70 percent off".
+2 Image mismatch + chip sync FIXED: background now changes as each pack is named, chip timed to
+  that pack's narration sentence.
+  Merged8+9 (starts 627.0s): intro world map; Cossacks 14.87s steppe/Yuan map (was Java/Dharma
+  estates) chip $5.99 70 percent off; Dharma 22.51s Coast of Gujarat (India) $12.99 35 percent off;
+  Mandate 29.60s Later Jin/China/Japan map $12.99 35 percent off; Cradle 35.61s army screenshot $10.99.
+  Scene23 (starts 752.0s): Leviathan 8.07s Leviathan Java map $12.99 35 percent off; Origins 11.89s
+  Origins Africa/Arabia $5.99 40 percent off; El Dorado 15.33s New Granada $4.49 70 percent off;
+  Golden Century 19.04s Iberia/France map $5.99 40 percent off; Rule Britannia 22.80s navy ship
+  $5.99 40 percent off; Mare Nostrum 26.59s Mediterranean map $9.74 35 percent off.
+  (Was: Teutonic Order mission tree under all packs, El Dorado chip while caption said Rule Britannia.)
+  Also fixed same way: Scene21 Winds/Domination combined chip 4.18-9.15s "$15.99 each 20 percent off"
+  (one narration sentence names both), King of Kings 9.22s, Lions of the North 12.56s with Lions
+  background, Domination background at 16.99s "Domination is a major-powers pack";
+  Scene22 Emperor chip 0.30-6.80s; Scene24 Wealth 6.32s trade node, Conquest 10.54s North America,
+  Res Publica 14.34s government panel. EN/ZH captions in these scenes re-timed to the same sentence
+  starts (was word-proportional / equal-split drift).
+  No pack-specific official screenshot exists in the stash for Cossacks/Dharma/Mandate/Cradle/
+  El Dorado/Golden Century/Rule Britannia/Mare Nostrum; backgrounds are thematically matching
+  official EU4 screenshots that do not depict a different named pack. Source + prior-use per image
+  in image-usage-list-v6.md. Frames: frame-merged-*.jpg, frame-scene21-*.jpg, frame-scene22-chip.jpg,
+  frame-scene23-*.jpg, frame-scene24-chip.jpg.
+3 Scene14 credit FIXED: bottom-left credit now reads "Official screenshot shown for context -
+  not identified as AI-written" for the whole Scene14 (AI-help discussion). frame-scene14-credit.jpg
+  (+bilibili-zh) shows it during "Paradox said AI had helped with ideation and phrasing".
+4 End card FIXED: "FULL GUIDE ON OUR SITE" and "READ THE FULL GUIDE" both replaced with
+  "MORE GUIDES", helper "Scan the code for more guides.", QR pill "SCAN FOR MORE"
+  (QR still https://grand-strategy-hub.com/ homepage). Subline "Two new podcasts a week"
+  replaces "New podcast Wednesday and Saturday". frame-endcard.jpg (+bilibili-zh), end_card_v6.mp4.
+5 Scene7 line FIXED, re-voiced: "...S tier, in our opinion, and the first pack to buy."
+  Same free pipeline as v5 (/opt/hatch/bin/tts, voice avocado_v2:TruthTeller = Voice 9 Wise
+  Lighthouse), only Scene7 re-rendered (audio_v6/Scene7.mp3, 32.8s vs 34.8s in v5; all other
+  narration copied unchanged from audio_v5). EN caption 00:03:40,845 "S tier, in our opinion,
+  and the first pack to buy." ZH updated: 我们认为评S级（观点），这是首个要买的扩展包。
+  frame-scene7-caption.jpg (+bilibili-zh). Total runtime 1084.64s (v5 1086.64s).
+6 Corrected image counts FIXED in image-usage-list-v6.md: Scene14 ck3-silk-store2026-00
+  md5 244a9167... prior 1 (ep1 scene1) not 0, ep3 = 2nd use; Scene27 ck3-silk-store2026-03-v4
+  md5 38562c8c... prior 1 (ep1 scene5) not 0, ep3 = 2nd use. P1A FLAG: P1A cannot post with
+  either image (would be 3rd use) - swap in P1A or hold P1A. P1A not edited in this task.
+  New v6 backgrounds: prior 1 each (EU4 trade companies long video) for steppe, Gujarat, navy,
+  trade node, North America images - ep3 = 2nd, now exhausted; prior 0 confirmed for world map,
+  Later Jin, army, New Granada, Iberia/France, Mediterranean, government images.
+  No image exceeds 2 total uses including ep3.
+7 Bilibili Chinese captions INCLUDED: burned-in ZH frames extracted from the v6 Bilibili render:
+  frame-03s-hook-bilibili-zh.jpg, frame-20s-preview-eu5-bilibili-zh.jpg,
+  frame-scene7-caption-bilibili-zh.jpg, frame-scene14-credit-bilibili-zh.jpg,
+  frame-merged-cossacks-bilibili-zh.jpg, frame-scene23-eldorado-bilibili-zh.jpg,
+  frame-scene24-chip-bilibili-zh.jpg, frame-endcard-bilibili-zh.jpg. ZH caption text visible
+  burned in on all. Bilibili cover unchanged from v5 (bilibili-cover-zh-v6-unchanged-from-v5.jpg).
+  Bilibili not approved until Claude sees these frames; YouTube not blocked by this item.
+Thumbnail: unchanged from v5 (Claude APPROVED v5 thumbnail), thumbnail-v6-unchanged-from-v5.jpg.
+Chapters-v6 (shifted 2s by Scene7): 0:00 Ch1 The verdict / 1:56 Ch2 S tier / 4:18 Ch3 Crusader
+Kings 3 / 6:54 Ch4 Europa Universalis 5 / 10:27 Ch5 Europa Universalis 4 / 14:38 Ch6 Wait list
+and baskets. Cards: ep1 Scene14 start 352.1s, ep2 Scene18 start 520.0s, end screen final 15s
+from 1069.64s. EN podcast-03-en-v6.srt, ZH podcast-03-zh-v6.srt (215 cues, last 下一期见。).
+Files: base_v6.mp4 402,429,049 bytes 1084.79s 1920x1080 md5 1fd457d757761ccaff00c5a4af1b25bb;
+master podcast-03-winter-sale-v6.mp4 404,155,190 bytes 1084.79s md5 1b6bce3170a0276e470f55689afbe622;
+YT720 podcast-03-winter-sale-yt-v6.mp4 51,605,980 bytes 1084.87s 1280x720 md5 6515c82c0675a98557136edb45c9d8f7;
+Bilibili zh burned podcast-03-winter-sale-bilibili-zh-v6.mp4 124,983,448 bytes 1084.87s
+md5 09007493c5a27668e484c5c80835d790. Script script-v6.md.
+
+MEMORANDUM CHECK (build side, frame-verified by builder)
+- Hook in first seconds: PASS frame-03s-hook.jpg BUY ROADS TO POWER $14.99, then SKIP Silk, split.
+- Splash channel intro at beginning: PASS frame-11s-splash.jpg GRAND STRATEGY HUB / PODCAST Ep03.
+- What's-coming preview: PASS frame-14s-preview.jpg + frame-20s-preview-eu5.jpg chips + captions.
+- All text animated (slide/fade): PASS headlines/chips/captions/credit use slide+fade in build_v6.py,
+  same system as v5; chips visible mid-animation states in frames.
+- Transitions/SFX: PASS fade in/out per segment, whoosh at chapters/preview, pops, splash sting,
+  Komiku Ambiant Wait music bed (same as v5).
+- 20+ different in-game screenshots, matched to narration: PASS 25+ distinct official screenshots,
+  pack scenes now change background per pack named (blocker 2).
+- Voice 9 Wise Lighthouse: PASS avocado_v2:TruthTeller all scenes incl. re-voiced Scene7.
+- Bold-hook thumbnail: PASS unchanged Claude-approved v5 thumbnail.
+- No host image: PASS none in any frame. No "AI HOST" words: PASS grep of build_v6.py,
+  script-v6.md, EN/ZH SRTs = 0 hits; no such text in frames.
+- SEO/chapters/captions/cards/end screen/playlist/pinned comment: PARTIAL - chapters-v6, EN/ZH
+  SRTs and end card ready in files; cards/end screen/playlist/pinned comment are upload-time
+  steps, NOT done (nothing uploaded). Description/tags/pinned text unchanged from evidence-v5.txt
+  except chapters shifted 2s and Scene7 line.
+- Bilibili Chinese + Instagram same day: PARTIAL - Bilibili zh render + burned-in frames ready;
+  Instagram same-day is a publish-time step, not done.
+- Claude APPROVED final before public: FAIL/PENDING - v6 not yet reviewed by Claude (limit resets
+  10:10 PM, no timezone shown). Nothing public. 22 Dec price/score recheck still pending.
