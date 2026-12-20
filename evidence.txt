@@ -1,0 +1,138 @@
+PODCAST 3 WINTER SALE V3 - CLAUDE EVIDENCE (20 Dec 2026)
+Private: https://youtu.be/Xh6qzgFMLsM (unlisted/private check by parent; NOT public)
+Master 1072.08s 17:52 md5 422cf125faca0616ca3ed0703bb07d45; YT720 md5 8b34251efafe6c4579c7e294a72f64c0; Bilibili zh burned md5 430abb56c14c2b8f4cf32ce60cb39034
+Opening scaled to VO: hook 0-9.96, splash 9.96-11.96 no VO, preview 11.96-23.68, scene2 23.68. Sequence/content per Claude spec.
+Loudness v3 -21.51 LUFS TP -2.17. ASR: no v3 ASR round-trip recorded; v1 faster-whisper base.en scenes1/7/14/17/21/26 prices/names correct, artifacts wait-tier/Auld Alliance/patch121.2. Flag: v3 ASR + owner first-60s listen still open.
+Voice Wise Lighthouse avocado_v2:TruthTeller fresh audio_v3. Music Komiku Ambiant Wait CC0, SFX synthesized.
+
+CHAPTERS/CARDS/END
+0:00 Buy this, skip that (the verdict)
+0:23 The verdict and rules
+1:57 S tier
+4:18 Crusader Kings 3
+7:53 Europa Universalis 5
+11:26 Europa Universalis 4
+13:51 Wait list and baskets
+Cards ep1 6:50 (Scene14), ep2 9:39 (Scene18). End screen final 15s from 1057.08 ep2+playlist+subscribe. Playlist Grand Strategy Podcast.
+
+FINAL CHANGED SCENES (exact VO)
+Merged8+9 EU4 chapter: For Europa Universalis four, four system packs are on sale, and what they add is narrower than the old shorthand. Basic estates and the government reform mechanic are already in the base game, so we will not sell those back to you. The Cossacks, five ninety-nine, adds the unique Cossack and Dhimmi estates and horde play. Dharma, twelve ninety-nine, adds unique reforms, trade company investments and centre of trade upgrades. Mandate of Heaven, twelve ninety-nine, adds Ages, Golden Eras and tributaries. Cradle of Civilization, ten ninety-nine, adds army professionalism and drilling. So these are A tier for players who use those systems, B tier for everyone else, not S tier for all. At seventy percent off, The Cossacks is our closest buy. At thirty-five percent off, Dharma and Mandate can wait unless your region needs them.
+Scene12: Royal Court is fourteen ninety-nine, fifty percent off. The court room is the headline, but the lasting value is artifacts, and the culture tools: hybrid cultures, and diverging from your parent culture. That is the part you will still use in a hundred hours. A tier for long campaigns and roleplay. B tier for short starts, where you never sit in court long enough to notice. And do not buy it before Roads to Power. Roads changes how you play. Royal Court changes how your court looks.
+Scene16 EU5 score sentence omit until verified 22Dec, flag Claude: Europa Universalis five, the base game, is forty-seven ninety-nine, twenty percent off, and the free patches through the recent updates are inside that price. You do not need any pack to get the current version of the simulation. Our tier: A for new players who specifically want the new simulation, with eyes open. It is the youngest game here and still being patched and argued about. Check the live store page before checkout. If you want a more established grand strategy game today, the eleven ninety-nine Europa Universalis four or fourteen ninety-nine Crusader Kings three base games are safer money. If you want to learn the new system while it grows, forty-seven ninety-nine is a fair door price.
+Scene17: Now the Premium maths, because the sale flips it. At full price, Premium is the cheaper way to buy all three packs. In this sale it is not. Premium Edition is eighty-four ninety-nine, no discount. Buy separately: base game forty-seven ninety-nine, Fate of the Phoenix seven ninety-nine, Across the Pillars nineteen ninety-nine. Total, seventy-five ninety-seven. That is nine dollars less than Premium, and Premium also includes the upcoming Auld Alliance pack, which is the only reason to still consider it. If you already own the base game, check the store's upgrade price before paying for anything twice. Our call: base game alone, or base plus Phoenix at fifty-five ninety-eight, and keep your money. Premium only makes sense if you are certain you will play both regions and want the next pack on day one. Certain is doing heavy lifting in that sentence.
+Scene21: EU4 packs, with the prices from our verified list. Winds of Change and Domination, fifteen ninety-nine each, twenty percent off. King of Kings, eleven ninety-nine, twenty percent off. Lions of the North, nine seventy-four, thirty-five percent off. Domination is a major-powers pack. The others are region packs, and the rule is the same as ever: A tier if you play those starts, skip if you do not. A shallow twenty percent discount is not a reason to buy content for a region you never touch. These go deeper in other sales. Patience is part of the tier list.
+Scene22: Emperor, twelve ninety-nine, thirty-five percent off, is built around the Holy Roman Empire and its neighbours. Same test as every region pack: if your campaigns live in Europe, it earns its place. If they do not, the discount is decoration. One bundle warning that applies to every pack in this chapter: check the owned-item price at checkout, not the banner price. Bundles are where sale money quietly leaks.
+Scene23: The cheap shelf. These packs add roughly one region's flavour or one mechanic, so the price has to do the persuading. Leviathan, twelve ninety-nine, thirty-five percent off. Origins, five ninety-nine, forty percent off. El Dorado and Golden Century, four forty-nine each, seventy percent off. Rule Britannia, five ninety-nine, forty percent off. Mare Nostrum, nine seventy-four, thirty-five percent off. At these prices the question changes. It is not whether the pack is essential. It is whether you will open it. Buy the one that matches your next campaign. Leave the rest on the shelf, however cheap the tag looks.
+Scene24 bargain: And the bargain bin, said with love. Wealth of Nations is two ninety-nine, seventy percent off. Conquest of Paradise is four forty-nine, seventy percent off. Res Publica is one forty-nine, seventy percent off. At these prices, almost nothing is a skip. The question is whether you will ever open it. Wealth of Nations is the exception worth naming: trade companies come from here, and at two ninety-nine it is the cheapest route to them. Res Publica at one forty-nine costs less than the coffee you are drinking. Buy them if a campaign touches them. Skip them if it never will. Cosmetics and music packs, same rule: only if you love the game enough to hear them for a hundred hours.
+Scene29: Last question, and it decides a future episode. Which game should we price-check next? EU5 after its next patch, EU4's full catalogue, or Crusader Kings three's older packs? Tell us what you liked, what you want next, and subscribe if this saved you money. New episodes are coming, and the next tier list is yours to choose.
+Scene30: Our guides live at grand-strategy-hub.com, and episodes one and two are linked below if you want the stories behind these scores. Buy systems, not starts. Buy on sale, not on launch. And we will see you in the next one.
+
+HOLD SOURCES (summary; full hold-list-verification.md in work dir)
+Royal Court hybrid/diverge: Paradox press release + CK3 Wiki Culture, verified hybrid, divergence feature-list.
+EU5 score scene16: UNVERIFIED, omitted from VO, live Steam 22Dec required.
+Cossacks/Dhimmi + tributaries: EU4 Wiki The Cossacks patch1.26 base estates; Paradox Mandate tributaries verified; Dhimmi conditions unverified not narrated.
+Pack focuses 21-24: Steam store copy verified Winds/Emperor/Origins/Leviathan/Conquest/ResPublica/Wealth.
+Premium scene17: Steam Premium Upgrade $39.99 no discount, Premium Edition $84.99, base $47.99 (19Dec fetch).
+Scene30 site EU4 DLC page exists; two claims conflict gate, not quoted.
+
+IMAGE MD5/DHASH (screenshots/ pool; v3 IMG map in build_v3.py, 25 distinct, Scene30 reuses tours-02)
+ck3-base-01.jpg md5=d0dd9b23e1e3a1d75b98419b073ac36d dhash=57d38a1cf2f2712b
+ck3-base-02.jpg md5=ff57168189fdfbb98dbac10fd9469587 dhash=64fffac1d0d2f1f3
+ck3-base-store2026-04.jpg md5=0e0e8fc416636e702ab4c1f52308de4b dhash=8f8f8e1717061797
+ck3-northern-lords-01.jpg md5=bd9fb8ff863b2b7af83d61a2f503bace dhash=e7ffeee673727626
+ck3-roads-gov-00.jpg md5=f381f4afb43063c8269e0e0db322fd89 dhash=ef4c6343834f541d
+ck3-roads-store-04.jpg md5=3a7d04ec23a1c88962bbe9bbe3faa08e dhash=076706574f473b3b
+ck3-royal-court-01.jpg md5=273ba3da837ac7504bdb1d50e309f6a6 dhash=1272dbd3d3f91d0e
+ck3-silk-store2026-00.jpg md5=244a9167521d77c22463f4479bfd3316 dhash=17175757134f1b3f
+ck3-tours-01.jpg md5=3091f687307ae8c5015a0694aedc3d12 dhash=f7f56df9b999b9b5
+ck3-tours-02.jpg md5=bc1efdd081acdbdedc3b979dcc67192b dhash=f4d4cacfc4c6d62e
+ck3-wandering-nobles-01.jpg md5=86e50302a75ce0072f6502ccc77a5b90 dhash=466762e3c14142a2
+eu4-base-01.jpg md5=031da7307dc67a8961c86ef9665a2f84 dhash=a1f7c347666ecece
+eu4-base-02.jpg md5=52aa88cf18cb2bebe32acd1e175e2774 dhash=d1242c1d1d1c2434
+eu4-domination-01.jpg md5=c2cba01bae0c84e0bf7f82bc801bed53 dhash=c4e0d8d8c8e33b31
+eu4-emperor-01.jpg md5=5377feb5d369a5be4fa4215067c209d1 dhash=d22292c1c1e88687
+eu4-leviathan-map-05.jpg md5=18a1bfa47db412adcb7f62105b087cc7 dhash=6353c3e399d90b06
+eu4-lions-north-01.jpg md5=4c0fffba1da192075bd3d5ee9f438447 dhash=8e1404b4b093dab8
+eu4-origins-map-00.jpg md5=c420630d609ad09f2abed67c465453b3 dhash=03070f3dc6ce8e6c
+eu5-base-01.jpg md5=835d77aad0750a33182d05e83e073490 dhash=9787270b9b97058b
+eu5-base-02.jpg md5=3bcf844dfe8e20f77b90344f088b36e1 dhash=d3d59ddd99dbb75b
+eu5-base-03.jpg md5=0b589575813d5b8b6bb15613d9566e87 dhash=c747479797239383
+eu5-phoenix-gov-02.jpg md5=1550d7be68e49593c7e6ed2e9d2e6d1b dhash=9313afcecbcb4b03
+eu5-phoenix-store-00.jpg md5=9d5ef8ced6243378f92cff30b29417c3 dhash=9b139b9797870311
+eu5-phoenix-store-01.jpg md5=e16777275555e9bb8c7e6e0f779c1403 dhash=97074f07574f8911
+eu5-pillars-store-01.jpg md5=69ac681b1e1e7cc9208b691605d48b68 dhash=ce67444c49454c5a
+eu5-pillars-store-02.jpg md5=1e5057538e036a75bf6413f5b7adfc26 dhash=8f9d97189888ca13
+Prior uses (image-usage-list.md hash recheck vs 7218 images): most 0; ck3-base-01 1 prior P1A, eu4-base-02 1 Q31, phoenix-store-01 1 R8, eu5-base-03 1 debt long = ep3 2nd use inside rule. FLAG Scene27 eu5-base-01 prior R3+R18 and Scene28 eu5-base-02 prior R17/R3 = at least 2 prior, ep3 would exceed at-most-two; Claude decision/swap needed. No ep2 retired images.
+
+BILIBILI PACKAGE
+Title: 冬季特卖2026：Paradox DLC诚实分级榜，买这个跳过那个 (EU5/EU4/CK3)
+Cover bilibili-cover-zh.jpg in pack. Burned-in Chinese captions frames 60s/500s in pack. ZH SRT 27 cues summary cues. Pinned: 这次冬季特卖你打算买哪个扩展包？关注我们看更多大战略内容。 AI narration in description. Account GrandstratrgyHub, upload same day public.
+
+DESCRIPTION/TAGS/PINNED (YouTube private as set)
+Title: Winter Sale 2026: The Honest Paradox DLC Tier List (EU5, EU4, CK3) | Grand Strategy Podcast 03
+Buy Roads to Power at $14.99, skip Silk & Silver at $29.99 with no discount. Honest Winter Sale tier list EU5 EU4 CK3, US Steam prices checked 17-19 Dec 2026. Sale ends 4 Jan 2027 recheck before checkout. No affiliate links. Chapters above. Links grand-strategy-hub.com/blog/best-eu4-dlc/ grand-strategy-hub.com ep1 https://youtu.be/M2HMyjELW8E ep2 https://youtu.be/-N8ekGxW2LU Opinion, not affiliated Paradox, official Steam screenshots commentary, AI narration. #EU5 #CK3 #Paradox #WinterSale #GrandStrategy
+Tags: Paradox, Steam Winter Sale, EU5, EU4, CK3, DLC tier list, Roads to Power, Silk and Silver, grand strategy podcast
+Pinned: Which pack are you buying this sale? Best DLC value you ever got (pack, price, hours)? Which game should we price-check next? Prices checked 17-19 Dec 2026 US Steam, recheck before checkout, sale ends 4 Jan. Guides: https://grand-strategy-hub.com/
+AI disclosure Yes, not kids, Gaming, English.
+
+CAPTIONS EN 279 cues first/last:
+1
+00:00:00,200 --> 00:00:03,785
+Buy Roads to Power at $14.99.
+2
+00:00:03,785 --> 00:00:07,968
+Skip Silk and Silver at $29.99, no discount.
+3
+00:00:07,968 --> 00:00:09,960
+Here is why, pack by pack.
+...
+277
+00:17:29,089 --> 00:17:30,645
+Buy systems, not starts.
+278
+00:17:30,645 --> 00:17:32,979
+Buy on sale, not on launch.
+279
+00:17:32,979 --> 00:17:36,480
+And we will see you in the next one.
+
+CAPTIONS ZH 27 cues first/last:
+1
+00:00:23,680 --> 00:01:15,000
+价格为美区Steam，12月17至19日核查，结账前请复核。
+2
+00:01:15,600 --> 00:01:56,480
+先买本体，CK3 $14.99，EU4 $11.99，EU5 $47.99。
+...
+26
+00:16:58,320 --> 00:17:20,320
+下一个想让我们核查价格的游戏是什么？
+27
+00:17:20,920 --> 00:17:36,480
+买系统，不买开局；打折买，不首发买。
+
+
+MEMORANDUM CHECK
+# Memorandum check V3 (19 Dec 2026)
+1 Hook first: PASS BUY Roads $14.99 / SKIP Silk $29.99 split, VO 0.2s.
+2 Splash channel intro beginning: PASS 9.96-11.96s GRAND STRATEGY HUB PODCAST Ep03, no VO/caption.
+3 What's coming: PASS 11.96-23.68s 3 screenshots chips FREE four EU4 DLCs / CK3 starter basket / EU5 Premium trap.
+   Note: Claude spec clock 0-19.3 scaled to fresh VO lengths (hook VO 9.56s, preview 11.32s); sequence/content exact, no atempo distortion. Claude final to confirm.
+4 All text animated: PASS headlines slide/fade, captions slide/fade max2 lines, chapter labels, chips, pill, splash/preview overlays.
+5 Transitions+SFX+CTA: PASS fades, synthesized impact/sting/whoosh/pops, subscribe pill Scene4 ask + Scene29 + end card QR.
+6 Min20 screenshots: PASS 25 distinct official Steam screenshots across opening/preview/26 units (26 files in screenshots/, Scene30 reuses tours-02, preview reuses 3 unit images).
+7 40-65%+: PASS screenshot background every unit (~100% scenes), official Steam only, prior-use in image-usage-list.md.
+8 Wise Lighthouse fresh audio_v3: PASS avocado_v2:TruthTeller all 28 units.
+9 Thumbnail: EXISTING thumbnail.jpg BUY THIS SKIP THAT (parent/Claude seen-check pending).
+10 No host/AI HOST: PASS grep 0.
+11 SEO package: chapters-v3.md, EN SRT v3, title/desc/tags in publish-package.md V3 section; cards/end/playlist parent upload.
+12 Bilibili zh burned + zh SRT + cover exist; Instagram/Facebook parent same-day public.
+13 Claude APPROVED final exact v3: PENDING parent.
+14 Verify live: PENDING parent private upload.
+15 Opening design approved before recreate: PASS Claude spec script-claude-approved-v3.md; frames verify_v3_final/contact-sheet.jpg eyeballed clean, no overlap, chapter matches.
+16 VO script+VO approved: PASS exact Claude VO text, fresh TTS; Claude final listen/approval pending parent.
+Duration 1072.08s (17:52), loudness -21.51 LUFS TP -2.17.
+Chapters: 0:00 verdict, 0:23 verdict/rules, 1:57 S tier, 4:18 CK3, 7:53 EU5, 11:26 EU4, 13:51 wait/baskets.
+Cards: ep1 Scene14 start 410.96s=6:50, ep2 Scene18 579.04s=9:39. End screen final 15s from 1057.08.
+
+22Dec price/score recheck still required before public Wed 23Dec 22:00 PKT; rebuild if Roads/Silk change.
