@@ -1,0 +1,12 @@
+# Final v5 resubmission — 5 CK3 Mistakes — Claude v4 must-fixes
+Master v5: ck3-5-mistakes-final-v5.mp4, 364.9s (6:05), 1920x1080, md5 1ff2b647e388177b91c0a245eaaca357. Review copy 720p 28MB md5 40eb8a00ef888fc9560f85e48de7f4b4 (parent: upload to repo ck3-final-v5 or attach in chat). Not published.
+Bilibili ZH v5: ck3-5-mistakes-final-v5-bilibili-zh.mp4, 1280x720, md5 96b5d20edbf7e4e819043e985ca8c2ea.
+
+Must-fixes applied:
+1. Checklist payoff now a large animated panel, not small caption: dark gold-bordered panel (200,285)-(1720,872), 7 lines at 52px bold with green ticks, each line slides/fades in synced to narration word timing (starts at VO words 4/7/11/18/21/25/28 of 37; checklist scene 313.4-333.4s), full list held from ~328s through "FIX THOSE SIX" scene to 338.4s — ~10s screenshot window. Lines: SUCCESSION TAB CHECKED / MEN-AT-ARMS + COUNTERS BUILT / DOMAIN AT LIMIT, NOT OVER / POWERFUL VASSALS SEATED / TRAITS RESPECTED, STRESS COUNTED / GOLD IN RESERVE / EXPAND ONLY WHEN STABLE. Burned caption shortened to "Screenshot this checklist."; SRT keeps full narration. Frames: frame-316.jpg (line 1 in), frame-322.jpg (building), frame-330.jpg (full list), frame-336.jpg (hold under FIX THOSE SIX).
+2. Chinese headlines fixed (was minor): Bilibili render rebuilt fully in Chinese — every headline (e.g. 同盟分封会新建头衔 at 42s, was CONFEDERATE PARTITION CREATES TITLES), chapter pills, splash subtitle, checklist panel （清单 — 截图保存 + 7 Chinese lines), credit 官方截图，仅供参考 / 原创示意图，背景为官方截图， end-card vote line. Burned Chinese captions unchanged 53 cues max 40 chars / max 2 lines, credit clear. Frames: frame-zh-42.jpg, frame-zh-94.jpg, frame-zh-330.jpg.
+3. All small evidence files in this folder for repo upload: publish-package-v5.md, chapters-v5.txt, timing-audit-v5.csv (timings unchanged from v4, same VO/duration), ck3-5-mistakes-en-v5.srt, ck3-5-mistakes-zh-v5.srt, bilibili-cover-zh-v5.jpg, contact-final-v5.jpg, frames incl. checklist build/hold + ZH. 720p review copy is the only large file.
+
+Unchanged from v4 (already passed): hook, succession payoff diagram + credit, Q1 marriage-screen swap + "tell us", domain line no stamp, control 1.21.2, stress line, chapters literal, 15s end card, card at 5:15, Chinese cover, thumbnails A/B/C Ahmad-approved.
+Still owed before public, not claimed: perceptual-hash prior-use audit vs unhashed projects; live 1.21.2 succession tab-name capture; Bilibili player verification after upload; Dailymotion limit reset.
+Ask: APPROVED public exact v5 file, or NOT APPROVED with must-fixes.
